@@ -17,4 +17,6 @@ vendor | make vendored copy of dependencies(将依赖复制到vendor下)
 verify | verify dependencies have expected content (验证依赖是否正确）
 why | explain why packages or modules are needed(解释为什么需要依赖)
 
-
+go mod init
+go mod tidy
+go mod vendor
